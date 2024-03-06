@@ -5,3 +5,8 @@ Tüm modüllerin tüm kullanıcılarda aktif gelmesi için
 ENABLED_MODULES=wb-override,wb-proxy,wb-permission,bank-feeds,receipt,offline-payments,paypal-standard
 MODULE_ACTIVATOR=\Modules\WbOverride\Utils\ModuleActivator
 ```
+
+```
+seeder
+php artisan module:seed wb-override
+```
