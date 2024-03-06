@@ -1,5 +1,5 @@
 # MUK Sprint 29.01.24 - 12.02.24
-- Tüm modüllerin tüm kullanıcılarda aktif gelmesi için aşağıdaki eklenmelidir. Aktif olmamasını istenilen modül kaldırılır, aktif olması istenilen eklenilebilir.
+- Tüm modüllerin tüm kullanıcılarda aktif gelmesi için aşağıdaki eklenmelidir. Aktif olmaması istenilen modüller kaldırılabilir.
 - MODULE_ACTIVATOR override edilmiştir.
 ```
 .env
