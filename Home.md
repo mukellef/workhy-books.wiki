@@ -22,8 +22,9 @@ MUKELLEF_API_CLIENT_ID=
 MUKELLEF_API_CLIENT_SECRET=
 ```
 
-User token için expires_at sütunu için çalıştırılmalıdır.
+User token için expires_at sütunu ve sentos_status için çalıştırılmalıdır.
 ```
 migration
 php artisan module:migrate wb-proxy
+php artisan module:migrate wb-override
 ```
