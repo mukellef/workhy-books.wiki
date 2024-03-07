@@ -12,6 +12,8 @@ seeder
 php artisan module:seed wb-override
 ```
 
-MUKELLEF_API_URL=https://mukellef-backend.test/
-MUKELLEF_API_CLIENT_ID=13
-MUKELLEF_API_CLIENT_SECRET=XdvAquCUihVjmADUWApPji0nLtJIDVyG6Ov0O9iI
+```
+MUKELLEF_API_URL=
+MUKELLEF_API_CLIENT_ID=
+MUKELLEF_API_CLIENT_SECRET=
+```
