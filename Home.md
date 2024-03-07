@@ -11,3 +11,7 @@ MODULE_ACTIVATOR=\Modules\WbOverride\Utils\ModuleActivator
 seeder
 php artisan module:seed wb-override
 ```
+
+MUKELLEF_API_URL=https://mukellef-backend.test/
+MUKELLEF_API_CLIENT_ID=13
+MUKELLEF_API_CLIENT_SECRET=XdvAquCUihVjmADUWApPji0nLtJIDVyG6Ov0O9iI
